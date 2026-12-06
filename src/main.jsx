@@ -54,8 +54,7 @@ const values = [
 
 function Logo({ light = false }) {
   return <a className={`brand ${light ? 'brand-light' : ''}`} href={import.meta.env.BASE_URL} aria-label="Life Care India home">
-    <span className="brand-mark"><Icon name="shield" size={25}/><span>LC</span></span>
-    <span className="brand-copy"><strong>LIFE CARE <b>INDIA</b></strong><small>SAFETY&nbsp; | &nbsp;QUALITY&nbsp; | &nbsp;SUSTAINABILITY</small></span>
+    <img className="brand-logo" src={`${import.meta.env.BASE_URL}life-care-india-logo.jpeg`} alt="LIFE CARE INDIA logo" />
   </a>;
 }
 
@@ -150,3 +149,4 @@ function App() {
 }
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><App/></React.StrictMode>);
+
