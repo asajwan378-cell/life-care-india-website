@@ -55,6 +55,7 @@ const values = [
 function Logo({ light = false }) {
   return <a className={`brand ${light ? 'brand-light' : ''}`} href={import.meta.env.BASE_URL} aria-label="Life Care India home">
     <img className="brand-logo" src={`${import.meta.env.BASE_URL}life-care-india-logo.jpeg`} alt="LIFE CARE INDIA logo" />
+    <span className="brand-copy"><strong>LIFE CARE <b>INDIA</b></strong><small>SAFETY&nbsp; | &nbsp;QUALITY&nbsp; | &nbsp;SUSTAINABILITY</small></span>
   </a>;
 }
 
